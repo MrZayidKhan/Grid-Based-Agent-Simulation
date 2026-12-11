@@ -335,7 +335,7 @@ license separately if you want to grant reuse rights.
 
 | **Team member** | **Contribution** |
 |:---|:---|
-| Mohammed Hassaan | UI and Graphics Rendering |
+| Mohammed Hassaan |  Designed the Pygame interface and handled grid, sprite, and graphics rendering |
 | Mohammad Muneeb | |
-| Mohammad Umair Z | |
-| Mohammad Zayid Khan | |
+| Mohammad Umair Z | Helped wire simulation statistics into the interface and tested agent behavior across maps |
+| Mohammad Zayid Khan |  |
