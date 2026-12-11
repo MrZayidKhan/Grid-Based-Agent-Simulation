@@ -1,23 +1,10 @@
-<div align="center">
+![Grid-Based Agent Simulation title card with an animated route through a maze](docs/hero.svg)
 
-<img src="docs/hero.svg" alt="AI Agent Grid Simulation — Explore. Remember. Adapt." width="100%" />
+# Grid-Based Agent Simulation
 
-<br />
+Watch a Python agent explore an unfamiliar map, learn from obstacles and hazards, and reuse its experience on later attempts. Play the included puzzle, switch to combat mode, or design a level in the built-in map editor.
 
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-Community_Edition-71E7CA?style=flat-square)
-![World](https://img.shields.io/badge/World-15_x_15-65B8FF?style=flat-square)
-![Learning](https://img.shields.io/badge/Learning-Experience_based-FF8B84?style=flat-square)
-
-### A small world. Every step leaves a memory.
-
-Watch an agent explore, make mistakes, remember obstacles, and change its movement preferences through experience.
-
-[Quick start](#quick-start) · [Watch it run](#watch-it-run) · [Controls](#controls) · [How it learns](#how-it-learns) · [Build a map](#map-editor-and-custom-maps)
-
-</div>
-
----
+[Watch the gameplay](#watch-it-run) · [Quick start](#quick-start) · [How it learns](#how-it-learns) · [Map editor](#map-editor-and-custom-maps) · [Tech stack](#tech-stack) · [Project team](#project-team)
 
 ## Watch it run
 
@@ -237,6 +224,15 @@ identity, preventing accidental reuse of unrelated memory. Older unversioned
 snapshots are rejected. Loading restores learned memory, **not** position, health,
 inventory, or a paused session. Timestamps restart at load time.
 
+## Tech stack
+
+| Area | Technology | Role |
+| --- | --- | --- |
+| Simulation | Python 3.11+, standard library | Agent policy, map validation, BFS benchmark, and persistence |
+| Graphics and input | pygame-ce | Game loop, keyboard and mouse input, rendering, and editor |
+| Data | JSON and CSV | Maps, learned memory, and run statistics |
+| Verification | unittest, GitHub Actions | Core logic checks and headless display smoke tests |
+
 ## Under the hood
 
 | Component | Responsibility |
@@ -249,11 +245,6 @@ inventory, or a paused session. Timestamps restart at load time.
 | `maps/` | Included JSON maps |
 | `tests/` | Policy boundaries, collision accounting, reset, memory, maps, and display smoke checks |
 | `.github/workflows/tests.yml` | Automated tests on pushes and pull requests |
-
-**Runtime:** Python and pygame-ce. **Standard library:** JSON, CSV, pathlib,
-collections/deque for BFS, hashlib for map identity, time/datetime, argparse,
-copy, math, and sys. **Tests:** unittest, unittest.mock, and tempfile.
-**Version control/automation:** Git, GitHub, and GitHub Actions.
 
 The legacy `ai.py` goal/replay/reinforcement helpers are not invoked by the game
 loop. DFS, UCS, and A* are not implemented.
@@ -321,20 +312,10 @@ Before making a public release, verify their redistribution terms and add the
 required credits or replace them with assets you can redistribute. Choose a code
 license separately if you want to grant reuse rights.
 
----
-
-<div align="center">
-
-**Explore a tile. Learn from the outcome. Take the next step.**
-
-<sub>Built with Python, Pygame, and a little curiosity.</sub>
-
-</div>
-
 ## Project team
 
-| **Team member** | **Contribution** |
-|:---|:---|
+| Team member | Contribution |
+| --- | --- |
 | **Mohammed Hassaan** | Designed the Pygame interface and rendered the grid and sprites. |
 | **Mohammad Muneeb** | Helped implement map-editor controls and tested custom maps. |
 | **Mohammad Umair Z** | Helped connect simulation statistics to the interface and tested agent behavior across maps. |
