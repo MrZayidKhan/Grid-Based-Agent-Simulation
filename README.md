@@ -335,7 +335,7 @@ license separately if you want to grant reuse rights.
 
 | **Team member** | **Contribution** |
 |:---|:---|
-| Mohammed Hassaan |  Designed the Pygame interface and handled grid, sprite, and graphics rendering |
-| Mohammad Muneeb | Helped implement map-editor controls and tested custom maps. |
-| Mohammad Umair Z | Helped wire simulation statistics into the interface and tested agent behavior across maps |
-| Mohammad Zayid Khan |  |
+| **Mohammed Hassaan** | Designed the Pygame interface and rendered the grid and sprites. |
+| **Mohammad Muneeb** | Helped implement map-editor controls and tested custom maps. |
+| **Mohammad Umair Z** | Helped connect simulation statistics to the interface and tested agent behavior across maps. |
+| **Mohammed Zayid Khan** | Developed the agent’s exploration, movement, and memory logic and the main simulation loop. |
